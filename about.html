@@ -12,20 +12,13 @@
   <link rel="icon" href="images/brand/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png" sizes="180x180">
   <link rel="preload" href="fonts/BebasNeue-Regular.ttf" as="font" type="font/ttf" crossorigin>
-  <!-- INTERNAL CSS: About-only framing for a detail of the jacket's weave. -->
+  <!-- INTERNAL CSS: a small, text-led About page. -->
   <style>
-    .about-weave { width: min(100%, 18rem); margin: 1.5rem 0 0; }
-    .about-weave-frame { position: relative; overflow: hidden; aspect-ratio: 5 / 2; }
-    .about-weave-frame img {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      width: 450%;
-      max-width: none;
-      height: auto;
-      transform: translate(-63.6%, -60.6%);
-    }
-    .about-weave .image-credit { margin: 0; padding: 0.5rem 0 0; font-size: 0.75rem; }
+    .about-page .about-story { max-width: 40rem; margin-inline: 0; padding-block: 0 3rem; }
+    .about-page .about-copy { font: normal 1rem/1.65 var(--font-body); }
+    .about-page .about-copy h1 { margin-bottom: 0.875rem; font: normal 1.375rem/1.35 var(--font-body); }
+    .about-page .about-copy p { margin: 0 0 0.875rem; }
+    .about-page .about-credit { margin-top: 2rem; }
   </style>
 </head>
 <body>
@@ -49,18 +42,11 @@
   <main id="main" class="about-page" tabindex="-1">
     <div class="wrap page-content">
       <article class="about-story" aria-labelledby="about-title">
-        <h1 class="visually-hidden" id="about-title">About FORM</h1>
-        <p class="about-eyebrow">Our point of view</p>
         <div class="about-copy">
-          <h2 class="about-statement">Look beyond the label.</h2>
-          <p>The label tells you who made it. The shape, fabric and construction are what make us look again.</p>
-          <p>We choose pieces for details you can see: a deeper neckline, an unexpected weave, or a cut that changes the silhouette.</p>
+          <h1 id="about-title">About FORM</h1>
+          <p>FORM is a designer archive featuring Raf Simons and Helmut Lang. The collection starts with ten pieces, from tailored jackets to textured tops and shorts.</p>
+          <p>We look for the details that make a garment worth keeping: how a collar sits, how a fabric moves, or how a cut changes the shape.</p>
         </div>
-        <a class="about-collection-link" href="category-1.html">View collection</a>
-        <figure class="about-weave">
-          <div class="about-weave-frame"><img src="images/products/form-06.webp" alt="Close-up of the jacket’s black-and-white woven grid." width="1000" height="1250" loading="lazy"></div>
-          <figcaption class="image-credit">Raf Simons jacket, fabric detail · <a href="https://www.parismuseescollections.paris.fr/fr/palais-galliera/oeuvres/veste-565">Paris Musées / Palais Galliera</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></figcaption>
-        </figure>
         <aside class="about-credit" aria-labelledby="member-name">
           <h2 id="member-name">Jaenn Viel F. Francisco</h2>
           <p>CS001 - 2 · Project owner, Designer Archive</p>

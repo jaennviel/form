@@ -33,8 +33,8 @@ The local [Bebas Neue font](fonts/BebasNeue-Regular.ttf) comes from the [Google 
 
 The original FORM wordmark, primary lockups, monograms, monochrome version, favicon and diagonal-cut pattern were drawn as SVG geometry for this project. They do not come from an icon pack or the garment-image sources. The PNG icons are exports of `images/brand/favicon.svg`.
 
-## Home hero and About detail
+## Homepage editorial
 
-Home and About use the [Raf Simons V-neck jacket](images/products/form-06.webp), [Paris Musées / Palais Galliera record](https://www.parismuseescollections.paris.fr/fr/palais-galliera/oeuvres/veste-565) 2015.43.2.1, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The same background-cleaned source used in the Collection is unchanged. Home shows the full jacket; About zooms into the weave with CSS. Both pages credit the source in the caption.
+[Photograph by Michael Austin](https://unsplash.com/photos/woman-in-black-and-white-plaid-coat-standing-beside-brown-concrete-wall-during-daytime-CS6AVpVo4NY), under the [Unsplash License](https://unsplash.com/license). This preview uses the original photo via Unsplash’s image CDN in responsive sizes, framed and shown in grayscale with CSS. The photograph is editorial; it does not show FORM stock, premises, or endorsement. About uses no image.
 
-The former rack photograph, [Vintage clothing displayed on racks in a store](https://unsplash.com/photos/vintage-clothing-displayed-on-racks-in-a-store-6tih6odK1Do) by [Long Chung](https://unsplash.com/@chungj07) under the [Unsplash License](https://unsplash.com/license), remains in the repository as two cropped WebP assets ([1600 px](images/archive-rack-1600.webp) and [800 px](images/archive-rack-800.webp)). Neither is displayed by Home or About.
+Previously used rack photo: [Long Chung on Unsplash](https://unsplash.com/photos/vintage-clothing-displayed-on-racks-in-a-store-6tih6odK1Do). The [large](images/archive-rack-1600.webp) and [small](images/archive-rack-800.webp) crops are retained as unused assets.

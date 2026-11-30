@@ -18,7 +18,7 @@ Download the repository and open `index.html` in a browser. No installation or b
 | --- | --- |
 | External | [`css/style.css`](css/style.css): shared layout, typography, navigation and responsive grid |
 | Internal | [`index.html`](index.html): the `<style>` block for the homepage hero |
-| Inline | [`index.html`](index.html): a one-off `letter-spacing` style on the homepage tagline |
+| Inline | [`index.html`](index.html): a one-off `letter-spacing` style on the homepage introduction |
 
 ## Submission
 
