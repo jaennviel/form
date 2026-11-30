@@ -33,10 +33,8 @@ The local [Bebas Neue font](fonts/BebasNeue-Regular.ttf) comes from the [Google 
 
 The original FORM wordmark, primary lockups, monograms, monochrome version, favicon and diagonal-cut pattern were drawn as SVG geometry for this project. They do not come from an icon pack or the garment-image sources. The PNG icons are exports of `images/brand/favicon.svg`.
 
-## Editorial hero source and edits
+## Home hero and About detail
 
-Hero: [Vintage clothing displayed on racks in a store — Long Chung](https://unsplash.com/photos/vintage-clothing-displayed-on-racks-in-a-store-6tih6odK1Do), [photographer](https://unsplash.com/@chungj07), [Unsplash License](https://unsplash.com/license). The photo page explicitly identifies this image as free to use under that license; no Unsplash+ license is involved. Editorial atmosphere only, not FORM premises, staff, inventory or a photo of any listed product. Credit is visible below the hero.
+Home and About use the [Raf Simons V-neck jacket](images/products/form-06.webp), [Paris Musées / Palais Galliera record](https://www.parismuseescollections.paris.fr/fr/palais-galliera/oeuvres/veste-565) 2015.43.2.1, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The same background-cleaned source used in the Collection is unchanged. Home shows the full jacket; About zooms into the weave with CSS. Both pages credit the source in the caption.
 
-Local optimized files: [1600 × 1000 WebP](images/archive-rack-1600.webp) and [800 × 500 WebP](images/archive-rack-800.webp). Source render URL: `https://images.unsplash.com/photo-1770012117407-02aa4bd203ec?fm=webp&w=1600&h=1000&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.72&q=78` (800 × 500 variant uses the corresponding width/height). Edits: lower-rack focal crop from the portrait original, proportional resizing and WebP compression through Unsplash’s image server. No recoloring, generative alteration, garment retouching or brand overlay. Responsive `srcset` loads a smaller file when suitable; CSS cover framing fills the existing desktop/mobile image frame without distortion.
-
-Only this editorial hero has a CSS grayscale filter. Product files retain their source colors.
+The former rack photograph, [Vintage clothing displayed on racks in a store](https://unsplash.com/photos/vintage-clothing-displayed-on-racks-in-a-store-6tih6odK1Do) by [Long Chung](https://unsplash.com/@chungj07) under the [Unsplash License](https://unsplash.com/license), remains in the repository as two cropped WebP assets ([1600 px](images/archive-rack-1600.webp) and [800 px](images/archive-rack-800.webp)). Neither is displayed by Home or About.

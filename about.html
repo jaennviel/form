@@ -12,6 +12,21 @@
   <link rel="icon" href="images/brand/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png" sizes="180x180">
   <link rel="preload" href="fonts/BebasNeue-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <!-- INTERNAL CSS: About-only framing for a detail of the jacket's weave. -->
+  <style>
+    .about-weave { width: min(100%, 18rem); margin: 1.5rem 0 0; }
+    .about-weave-frame { position: relative; overflow: hidden; aspect-ratio: 5 / 2; }
+    .about-weave-frame img {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 450%;
+      max-width: none;
+      height: auto;
+      transform: translate(-63.6%, -60.6%);
+    }
+    .about-weave .image-credit { margin: 0; padding: 0.5rem 0 0; font-size: 0.75rem; }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -38,11 +53,14 @@
         <p class="about-eyebrow">Our point of view</p>
         <div class="about-copy">
           <h2 class="about-statement">Look beyond the label.</h2>
-          <p>A name can introduce a piece. Its shape, material and construction are what make us look again.</p>
-          <p>FORM brings together designer clothing that makes familiar forms feel different: quiet utility, unexpected textures and proportions that change a silhouette.</p>
-          <p>Ten pieces. Different points of view. Chosen for the details that stay interesting beyond a single season.</p>
+          <p>The label tells you who made it. The shape, fabric and construction are what make us look again.</p>
+          <p>We choose pieces for details you can see: a deeper neckline, an unexpected weave, or a cut that changes the silhouette.</p>
         </div>
         <a class="about-collection-link" href="category-1.html">View collection</a>
+        <figure class="about-weave">
+          <div class="about-weave-frame"><img src="images/products/form-06.webp" alt="Close-up of the jacket’s black-and-white woven grid." width="1000" height="1250" loading="lazy"></div>
+          <figcaption class="image-credit">Raf Simons jacket, fabric detail · <a href="https://www.parismuseescollections.paris.fr/fr/palais-galliera/oeuvres/veste-565">Paris Musées / Palais Galliera</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></figcaption>
+        </figure>
         <aside class="about-credit" aria-labelledby="member-name">
           <h2 id="member-name">Jaenn Viel F. Francisco</h2>
           <p>CS001 - 2 · Project owner, Designer Archive</p>
