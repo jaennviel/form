@@ -2,7 +2,7 @@
 
 FORM is a static designer archive storefront for CS001 (Introduction to Computing and Web Design). The collection features eight Raf Simons pieces and two Helmut Lang jackets. Prices are for demonstration only; items are not for sale.
 
-**[Live site](https://viel-form.vercel.app/) · [Collection source](category-1.html) · [Asset credits and licenses](CREDITS.md) · [Contribution sheet](contribution-submission-sheet.pdf)**
+**[Live site](https://viel-form.vercel.app/) · [Collection source](category-1.html) · [Asset credits and licenses](CREDITS.md)**
 
 ## Project owner
 
@@ -22,4 +22,4 @@ Download the repository and open `index.html` in a browser. No installation or b
 
 ## Submission
 
-Submit the live Vercel link, public GitHub link, project ZIP, and completed contribution sheet. On the sheet, record only work and commits you actually completed.
+Follow the course brief for the LMS submission. Download the project ZIP from this GitHub repository.
