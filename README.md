@@ -22,4 +22,4 @@ Download the repository and open `index.html` in a browser. No installation or b
 
 ## Submission
 
-Submit the live Vercel link, public GitHub link, project ZIP, and completed contribution sheet. AI assistance was used in preparing and editing the site; record only work and commits you actually completed on the sheet.
+Submit the live Vercel link, public GitHub link, project ZIP, and completed contribution sheet. On the sheet, record only work and commits you actually completed.
