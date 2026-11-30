@@ -359,3 +359,8 @@ input:user-invalid, textarea:user-invalid { border: 2px dashed #111111; }
 /* MAK requires direct attribution: these captions accompany the two unedited photos. */
 .required-photo-credit { display: block; margin-top: 0.75rem; color: #555555; font: normal 0.75rem/1.5 var(--font-body); overflow-wrap: anywhere; }
 .detail-photo .required-photo-credit { margin-bottom: 0; }
+
+/* CS001 Collection: brief verified specs and a plain-text action within each card. */
+.card-description { margin: 0 0 0.35rem; color: #62625f; font: normal 0.875rem/1.45 var(--font-body); text-align: center; overflow-wrap: anywhere; }
+.product-link .card-action { align-self: center; margin-top: auto; padding-top: 0.5rem; color: #62625f; font: normal 0.875rem/1.4 var(--font-body); text-decoration: none; }
+.product-link:hover .card-action, .product-link:focus-visible .card-action, .product-link:active .card-action { color: #111111; }
