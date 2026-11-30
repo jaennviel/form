@@ -3,7 +3,7 @@
 A static concept storefront for CS001 / Introduction to Computing and Web Design. Plain HTML5 and CSS3 only; no JavaScript, framework, backend, database, installation or build step. Displayed prices are classroom reference values, not offers or appraisals. Every page states: “Concept store. Items are not for sale.”
 
 **Public GitHub repository:** https://github.com/jaennviel/form  
-**Live Vercel website:** https://form-vert-psi.vercel.app  
+**Live Vercel website:** https://viel-form.vercel.app/  
 **Restricted working preview:** https://form-clothing-ipad.ciit-4080.chatgpt.site  
 **Section:** CS001 - 2
 
@@ -19,7 +19,7 @@ Solo work is instructor-approved, as confirmed by the student. One real member o
 
 The complete supplied `1-Intro_to_Computing_Web_Design_Ecommerce_Project.docx` was reread on 25 November 2026, including all tables and the 100-point rubric. No storefront sentence is required to say “school project” or repeat the assignment explanation. About must retain the store story and member roles; Contact must retain labels, inputs and a submit button.
 
-The Home blueprint lists “Hero banner, store intro, featured picks, category links.” Featured picks is omitted at the student’s latest explicit request. This is a documented exception to that Home blueprint, not a claim of full compliance. The brief requires a styled “View Details” or “Add to Cart” static link. At the student’s latest explicit request, the visible View details labels are omitted. Each Collection card remains one styled native link to its own product page, named from the garment heading and with a visible keyboard focus outline. The omitted wording is a documented exception to the brief’s named-action requirement.
+The Home blueprint lists “Hero banner, store intro, featured picks, category links.” Featured picks is omitted at the student’s latest explicit request. This is a documented exception to that Home blueprint, not a claim of full compliance. The brief requires a styled “View Details” or “Add to Cart” static link. The Collection now includes a visible View details label within each single linked card. Each Collection card remains one styled native link to its own product page, named from the garment heading and with a visible keyboard focus outline. The named action is visible without adding nested links or buttons.
 
 ## Files and basic use
 
@@ -41,7 +41,7 @@ brand-guidelines.pdf             Implemented visual identity and usage
 contribution-submission-sheet.pdf Fillable/printable submission and actual-work record
 ```
 
-All ten Collection cards include their matching local image, title and peso price inside one clickable card. Collection shows only the product image, name and price. Full photo credits and source/license links remain in the information column on the linked product pages and in this README. The grid uses four columns above 1100px, three from 801–1100px, and two at 800px and below, including phones. On phones the column gap is 1rem, image mats keep a consistent 4:5 ratio, and regular-weight names and prices stay centered underneath. Short descriptions are omitted at the student’s latest explicit request; full descriptions remain on each dedicated product page. This is a documented exception to the brief’s per-card description requirement. Each single anchor is named from its garment heading; no separate View details label is displayed. All dedicated product pages retain the garment description, price, design note and complete photo attribution. A “Collection › product name” breadcrumb replaces the Back to collection button; Collection remains a working return link. Previous/Next links follow the displayed Collection order without wrapping at the ends. The approved lineup contains eight Raf Simons garments and two Helmut Lang jackets. The ten existing product URLs are retained, with each listing updated to match its photograph.
+All ten Collection cards include their matching local image, title and peso price inside one clickable card. Collection shows the product image, name, price, short verified description and View details label. Full photo credits and source/license links remain in the information column on the linked product pages and in this README. The grid uses four columns above 1100px, three from 801–1100px, and two at 800px and below, including phones. On phones the column gap is 1rem, image mats keep a consistent 4:5 ratio, and regular-weight names and prices stay centered underneath. Short descriptions are drawn from the matching dedicated product pages. Each single anchor is named from its garment heading and contains a visible View details label. All dedicated product pages retain the garment description, price, design note and complete photo attribution. A “Collection › product name” breadcrumb replaces the Back to collection button; Collection remains a working return link. Previous/Next links follow the displayed Collection order without wrapping at the ends. The approved lineup contains eight Raf Simons garments and two Helmut Lang jackets. The ten existing product URLs are retained, with each listing updated to match its photograph.
 
 ## Explain all three CSS methods
 
@@ -85,7 +85,7 @@ The older restricted Sites preview does not replace the required public GitHub �
 | --- | --- | --- |
 | HTML5 structure and completeness — 20 | Home, one category, About, Contact and ten product pages; semantic landmarks and relative links | Source checked; no score guaranteed |
 | Three CSS methods — 25 | Shared stylesheet, Home head style, Home tagline inline tracking; code comments and explanation above | Source checked |
-| Catalog depth — 25 | One approved solo category, 10 products with images, titles, peso prices and clickable cards; full descriptions on product pages | Source checked; card descriptions and named-action wording omitted at student request |
+| Catalog depth — 25 | One approved solo category, 10 products with images, titles, peso prices and clickable cards; full descriptions on product pages | Source checked; card descriptions and named-action wording added on submission-preparation branch |
 | UI/UX and responsiveness — 15 | Existing white theme, focus, contrast, 4:5 image handling, Grid/Flexbox and responsive rules | Source and local Chromium responsive navigation checks passed; physical-device testing pending |
 | GitHub and Vercel — 15 | Public repository and production URL verified; GitHub upload commit automatically deployed on Vercel | Hosting verified; genuine student coding contribution evidence pending |
 
@@ -145,3 +145,7 @@ Each of the ten product pages has a labeled, ordered breadcrumb trail and separa
 The photo, designer-first product title and PHP reference price stay visible; the redundant standalone designer line is removed. Product-page titles use regular Arial at 28–40 px and prices use regular Arial at 20 px (at the default root text size). The matching description and “Why it’s here” note are visible as plain text. All ten source credits appear in the product information notes alongside the image on wider screens and below it on phones. At widths above 600 px the photo is on the left and the title, price, description and design note are on the right; phones stack the photo above the text. No dropdowns or + controls remain on product pages. Full license links remain visible and are recorded in the image-source table above.
 
 The current source and viewport checks are listed above. The dedicated product-page URLs are preserved while their product identities, photos, descriptions, demo prices and credits match the approved lineup.
+
+## CS001 submission-preparation notes
+
+The Collection now includes short product-page-verified specifications and a visible plain-text View details action in each card. Featured Picks remains intentionally absent from Home and is a possible rubric gap. The deadline and genuine coding contributions remain blank/pending verification. The PDF submission sheet still needs its live URL checked and corrected if necessary. Do not claim this branch is deployed until merged and the Vercel production commit is confirmed. Physical-device and live redirect checks must be recorded separately from source inspection.
