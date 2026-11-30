@@ -1,0 +1,55 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/product-form-01.html",
+      "destination": "/products/product-form-01.html",
+      "permanent": false
+    },
+    {
+      "source": "/product-form-02.html",
+      "destination": "/products/product-form-02.html",
+      "permanent": false
+    },
+    {
+      "source": "/product-form-03.html",
+      "destination": "/products/product-form-03.html",
+      "permanent": false
+    },
+    {
+      "source": "/product-form-04.html",
+      "destination": "/products/product-form-04.html",
+      "permanent": false
+    },
+    {
+      "source": "/product-form-05.html",
+      "destination": "/products/product-form-05.html",
+      "permanent": false
+    },
+    {
+      "source": "/product-form-06.html",
+      "destination": "/products/product-form-06.html",
+      "permanent": false
+    },
+    {
+      "source": "/product-form-07.html",
+      "destination": "/products/product-form-07.html",
+      "permanent": false
+    },
+    {
+      "source": "/product-form-08.html",
+      "destination": "/products/product-form-08.html",
+      "permanent": false
+    },
+    {
+      "source": "/product-form-09.html",
+      "destination": "/products/product-form-09.html",
+      "permanent": false
+    },
+    {
+      "source": "/product-form-10.html",
+      "destination": "/products/product-form-10.html",
+      "permanent": false
+    }
+  ]
+}

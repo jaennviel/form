@@ -28,7 +28,8 @@ Open root `index.html` in a browser, or host the same relative-path files direct
 ```text
 index.html                        Hero, introduction and Collection link
 category-1.html                   Single Collection page, all 10 products
-product-form-01.html ... -10.html One product per dedicated page
+products/product-form-01.html ... -10.html One product per dedicated page
+vercel.json                     Redirects previous root-level product URLs on Vercel
 about.html                        Store story, real member details/placeholders and assigned role
 contact.html                      Labeled static inquiry form and no-message-sent result
 details.html                      Compatibility landing page linking to Collection
